@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  min-width: 240px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f7f5f0;
+  color: #1e1e1e;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e0d7c8;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.stats {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.label {
+  color: #4f4f4f;
+}
+
+.value {
+  font-weight: 700;
+}
+
+.meta {
+  font-size: 12px;
+  color: #6a6a6a;
+  margin-bottom: 8px;
+}
+
+.hint {
+  font-size: 12px;
+  color: #6a6a6a;
+  margin-bottom: 8px;
+}
+
+.options-btn {
+  width: 100%;
+  padding: 6px;
+  background: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.options-btn:hover {
+  background: #e4e4e4;
+}
+
+#flagged {
+  color: #d95f02;
+}

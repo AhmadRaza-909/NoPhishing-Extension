@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="options.css" />
+    <title>NoPhishing Settings</title>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>NoPhishing Settings</h1>
+
+      <section class="card">
+        <h2>Rule toggles</h2>
+        <label><input type="checkbox" id="enableIpCheck" /> IP address in URL</label>
+        <label><input type="checkbox" id="enablePunycodeCheck" /> Punycode domain</label>
+        <label><input type="checkbox" id="enableMixedScriptCheck" /> Mixed-script domain</label>
+        <label><input type="checkbox" id="enableSubdomainCheck" /> Excessive subdomains</label>
+        <label><input type="checkbox" id="enableSuspiciousTldCheck" /> Suspicious TLDs</label>
+        <label><input type="checkbox" id="enableShortenerCheck" /> URL shorteners</label>
+        <label><input type="checkbox" id="enableMismatchCheck" /> Link text mismatch</label>
+        <label><input type="checkbox" id="enableCredentialCheck" /> Embedded credentials</label>
+        <label><input type="checkbox" id="enableDigitRatioCheck" /> High digit ratio in hostname</label>
+        <label><input type="checkbox" id="enableHostLengthCheck" /> Very long hostname</label>
+        <label><input type="checkbox" id="enableEmbeddedUrlCheck" /> URL contains another URL</label>
+        <label><input type="checkbox" id="enableLongUrlCheck" /> Long or encoded URLs</label>
+        <label><input type="checkbox" id="enableHttpLoginCheck" /> Login-like path over HTTP</label>
+        <label><input type="checkbox" id="ignoreSearchPages" /> Ignore search result pages</label>
+      </section>
+
+      <section class="card">
+        <h2>Thresholds</h2>
+        <div class="field">
+          <label for="maxSubdomains">Max domain parts</label>
+          <input type="number" id="maxSubdomains" min="2" max="10" />
+        </div>
+        <div class="field">
+          <label for="maxUrlLength">Max URL length</label>
+          <input type="number" id="maxUrlLength" min="40" max="500" />
+        </div>
+        <div class="field">
+          <label for="maxParams">Max query params</label>
+          <input type="number" id="maxParams" min="1" max="30" />
+        </div>
+        <div class="field">
+          <label for="digitRatioThreshold">Min digit ratio (0 - 1)</label>
+          <input type="number" id="digitRatioThreshold" min="0" max="1" step="0.05" />
+        </div>
+        <div class="field">
+          <label for="minHostLength">Min hostname length</label>
+          <input type="number" id="minHostLength" min="10" max="80" />
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Lists</h2>
+        <label for="suspiciousTlds">Suspicious TLDs (comma separated)</label>
+        <textarea id="suspiciousTlds" rows="3"></textarea>
+
+        <label for="shortenerDomains">Shortener domains (comma separated)</label>
+        <textarea id="shortenerDomains" rows="3"></textarea>
+      </section>
+
+      <section class="card">
+        <h2>Verify API</h2>
+        <p class="note">Used only when you click Verify on a flagged link.</p>
+        <div class="field">
+          <label for="apiEndpoint">API endpoint</label>
+          <input type="text" id="apiEndpoint" placeholder="https://api.example.com/verify" />
+        </div>
+        <div class="field">
+          <label for="apiKey">API key (optional)</label>
+          <input type="text" id="apiKey" placeholder="Your API key" />
+        </div>
+      </section>
+
+      <div class="actions">
+        <button id="save">Save settings</button>
+        <span class="status" id="status"></span>
+      </div>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>

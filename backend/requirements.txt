@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-whois
+pydantic
+scikit-learn
+pandas
+joblib
+httpx

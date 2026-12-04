@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>NoPhishing</title>
+  </head>
+  <body>
+    <div class="card">
+      <div class="title">NoPhishing</div>
+      <div class="stats">
+        <div class="stat">
+          <span class="label">Links scanned</span>
+          <span class="value" id="scanned">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">Flagged</span>
+          <span class="value" id="flagged">0</span>
+        </div>
+      </div>
+      <div class="meta" id="lastScan">Last scan: -</div>
+      <div class="hint">Click the NP icon next to a highlighted link for details.</div>
+      <button class="options-btn" id="optionsBtn">Settings</button>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
